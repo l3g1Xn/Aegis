@@ -1,6 +1,7 @@
 {
-  "name": "app-builder-workspace",
+  "name": "aegis",
   "private": true,
+  "description": "Aegis post-quantum session client.",
   "sideEffects": false,
   "type": "module",
   "overrides": {

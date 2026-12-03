@@ -10,3 +10,7 @@ dist
 *.log
 .DS_Store
 *.zip
+*.apk
+*.keystore
+*.idsig
+
